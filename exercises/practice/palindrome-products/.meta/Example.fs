@@ -9,34 +9,29 @@ let isPalindrome n =
 
     result = n
 
-let palindrome predicate compare startValue minFactor maxFactor = 
+let private factorPairs minFactor maxFactor product =
+    [for x in minFactor .. int (sqrt (float product)) do
+        if product % x = 0 && product / x <= maxFactor then
+            yield x, product / x]
+
+let private firstPalindrome minFactor maxFactor products =
     if minFactor > maxFactor then
         invalidArg "minFactor" "min must be <= max"
-    else
-        let allPalindromes = 
-            let mutable compareValue = startValue
-            [for y in minFactor..maxFactor do
-                 for x in minFactor ..y do
-                     let prod = x * y
-                     if (compare prod compareValue) && isPalindrome prod then
-                        compareValue <- prod
-                        yield prod, (x, y)]
 
-        if List.isEmpty allPalindromes then (None,[])
-        else
-            let value = 
-                allPalindromes 
-                |> List.map fst 
-                |> predicate
-            
-            let factors = 
-                allPalindromes 
-                |> List.filter (fun x -> fst x = value) 
-                |> List.map snd 
-                |> List.sort
+    let palindrome =
+        products
+        |> Seq.filter isPalindrome
+        |> Seq.map (fun product -> product, factorPairs minFactor maxFactor product)
+        |> Seq.tryFind (fun (_, factors) -> not (List.isEmpty factors))
 
-            (Some value, factors)
+    match palindrome with
+    | Some (product, factors) -> (Some product, factors)
+    | None -> (None, [])
 
-let largest minFactor maxFactor = palindrome List.max (>=) 0 minFactor maxFactor
+let largest minFactor maxFactor =
+    seq { maxFactor * maxFactor .. -1 .. minFactor * minFactor }
+    |> firstPalindrome minFactor maxFactor
 
-let smallest minFactor maxFactor = palindrome List.min (<=) System.Int32.MaxValue minFactor maxFactor
+let smallest minFactor maxFactor =
+    seq { minFactor * minFactor .. maxFactor * maxFactor }
+    |> firstPalindrome minFactor maxFactor

@@ -4,7 +4,8 @@ open System
 
 let isPrime (n: int) = 
     let r = Math.Floor(Math.Sqrt(n |> double)) |> int
-    r < 5 || Seq.init (r - 4) id |> Seq.forall (fun x -> n % (5 + x) <> 0)
+    let rec hasNoDivisorFrom x = x > r || (n % x <> 0 && hasNoDivisorFrom (x + 2))
+    hasNoDivisorFrom 5
 
 let rec possiblePrimes n = 
     seq { 

@@ -2,7 +2,14 @@ module PerfectNumbers
 
 type Classification = Perfect | Abundant | Deficient
 
-let sumOfFactors n = [for x in 1..n / 2 do if n % x = 0 then yield x] |> List.sum
+let sumOfFactors n =
+    let factors =
+        [for x in 1 .. int (sqrt (float n)) do
+            if n % x = 0 then
+                yield x
+                if x <> n / x then yield n / x]
+
+    List.sum factors - n
 
 let classify n : Classification option = 
     match n with
