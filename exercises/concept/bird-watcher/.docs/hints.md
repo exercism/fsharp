@@ -34,7 +34,7 @@
 
 [creating-arrays]: https://docs.microsoft.com/en-us/dotnet/fsharp/language-reference/arrays#creating-arrays
 [length-function]: https://fsharp.github.io/fsharp-core-docs/reference/fsharp-collections-arraymodule.html#length
-[length-property]: https://docs.microsoft.com/en-us/dotnet/api/system.array.length?redirectedfrom=MSDN&view=netcore-3.1#System_Array_Length
+[length-property]: https://learn.microsoft.com/en-us/dotnet/api/system.array.length
 [sum-function]: https://fsharp.github.io/fsharp-core-docs/reference/fsharp-collections-arraymodule.html#sum
 [contains-function]: https://fsharp.github.io/fsharp-core-docs/reference/fsharp-collections-arraymodule.html#contains
 [set-function]: https://fsharp.github.io/fsharp-core-docs/reference/fsharp-collections-arraymodule.html#set
