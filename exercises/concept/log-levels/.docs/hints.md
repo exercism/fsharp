@@ -17,8 +17,8 @@
 
 - There is a [built-in operator][plus-operator] to concatenate strings.
 
-[methods]: https://docs.microsoft.com/en-us/dotnet/api/system.string?view=netcore-3.1#methods
-[index-of]: https://docs.microsoft.com/en-us/dotnet/api/system.string.indexof?view=netcore-3.1
-[trim]: https://docs.microsoft.com/en-us/dotnet/api/system.string.trim?view=netcore-3.1
-[to-lower]: https://docs.microsoft.com/en-us/dotnet/api/system.string.tolower?view=netcore-3.1
+[methods]: https://learn.microsoft.com/en-us/dotnet/api/system.string#methods
+[index-of]: https://learn.microsoft.com/en-us/dotnet/api/system.string.indexof
+[trim]: https://learn.microsoft.com/en-us/dotnet/api/system.string.trim
+[to-lower]: https://learn.microsoft.com/en-us/dotnet/api/system.string.tolower
 [plus-operator]: https://docs.microsoft.com/en-us/dotnet/fsharp/language-reference/strings#string-operators
