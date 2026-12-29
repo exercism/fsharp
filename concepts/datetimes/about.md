@@ -10,9 +10,9 @@ An important aspect of dates in F# is that they are culture-dependent. As such, 
 
 When using a `DateTime` in a `sprintf` call, instead of manually converting the `DateTime` to a `string` and using the `%s` string placeholder, one can use the [`%O` placeholder][object-placeholder], which will automatically convert the `DateTime` to its `string` value.
 
-[parse]: https://docs.microsoft.com/en-us/dotnet/api/system.datetime.parse?view=netcore-3.1#System_DateTime_Parse_System_String_
-[operators]: https://docs.microsoft.com/en-us/dotnet/api/system.datetime?view=netcore-3.1#operators
-[properties]: https://docs.microsoft.com/en-us/dotnet/api/system.datetime?view=netcore-3.1#properties
-[to-string]: https://docs.microsoft.com/en-us/dotnet/api/system.datetime.tostring?view=netcore-3.1
+[parse]: https://learn.microsoft.com/en-us/dotnet/api/system.datetime.parse#system-datetime-parse(system-string)
+[operators]: https://learn.microsoft.com/en-us/dotnet/api/system.datetime#operators
+[properties]: https://learn.microsoft.com/en-us/dotnet/api/system.datetime#properties
+[to-string]: https://learn.microsoft.com/en-us/dotnet/api/system.datetime.tostring
 [object-placeholder]: https://fsharpforfunandprofit.com/posts/printf/#formatting-for-dummies
-[methods]: https://learn.microsoft.com/en-us/dotnet/api/system.datetime?view=netcore-3.1#methods
+[methods]: https://learn.microsoft.com/en-us/dotnet/api/system.datetime#methods

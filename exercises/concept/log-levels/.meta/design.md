@@ -29,4 +29,4 @@
 
 - `basics`: know how to define functions.
 
-[string]: https://docs.microsoft.com/en-us/dotnet/api/system.string?view=netcore-3.1
+[string]: https://learn.microsoft.com/en-us/dotnet/api/system.string

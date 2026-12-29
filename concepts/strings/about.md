@@ -34,8 +34,8 @@ let name = "Jane"
 
 [verbatim]: https://docs.microsoft.com/en-us/dotnet/fsharp/language-reference/strings#verbatim-strings
 [triple-quoted]: https://docs.microsoft.com/en-us/dotnet/fsharp/language-reference/strings#triple-quoted-strings
-[methods]: https://docs.microsoft.com/en-us/dotnet/api/system.string?view=netcore-3.1#methods
-[properties]: https://docs.microsoft.com/en-us/dotnet/api/system.string?view=netcore-3.1#properties
+[methods]: https://learn.microsoft.com/en-us/dotnet/api/system.string#methods
+[properties]: https://learn.microsoft.com/en-us/dotnet/api/system.string#properties
 [string-module]: https://fsharp.github.io/fsharp-core-docs/reference/fsharp-core-stringmodule.html
 [escaping]: https://docs.microsoft.com/en-us/dotnet/fsharp/language-reference/strings#remarks
 [plus-operator]: https://docs.microsoft.com/en-us/dotnet/fsharp/language-reference/strings#string-operators

@@ -144,7 +144,7 @@ If you do find yourself in the unenviable position of dealing with the minutiae 
 
 If you are working in an environment where you are dealing with multiple cultures or the culture is important in some parts of the code but not others then be aware of the overloads of [`ToUpper`][to-upper] and [`ToLower`][to-lower] which take a culture and [`ToUpperInvariant`][to-upper-invariant] and [`ToLowerInvariant`][to-lower-invariant] which will provide a consistent result irrespective of the current [culture][culture-info].
 
-[chars-docs]: https://learn.microsoft.com/en-us/dotnet/api/system.char?view=net-8.0
+[chars-docs]: https://learn.microsoft.com/en-us/dotnet/api/system.char
 [culture-info]: https://docs.microsoft.com/en-us/dotnet/api/system.globalization.cultureinfo
 [uint16]: https://docs.microsoft.com/en-us/dotnet/api/system.uint16
 [string-info]: https://docs.microsoft.com/en-us/dotnet/api/system.globalization.stringinfo
@@ -159,5 +159,5 @@ If you are working in an environment where you are dealing with multiple culture
 [is-digit]: https://docs.microsoft.com/en-us/dotnet/api/system.char.isdigit
 [get-next-text-element]: https://docs.microsoft.com/en-us/dotnet/api/system.globalization.stringinfo.getnexttextelement
 [compare-to]: https://docs.microsoft.com/en-us/dotnet/api/system.char.compareto
-[Char-methods]: https://learn.microsoft.com/en-us/dotnet/api/system.char?view=net-8.0#methods
-[System-string]: https://learn.microsoft.com/en-us/dotnet/api/system.string?view=net-8.0
+[Char-methods]: https://learn.microsoft.com/en-us/dotnet/api/system.char#methods
+[System-string]: https://learn.microsoft.com/en-us/dotnet/api/system.string

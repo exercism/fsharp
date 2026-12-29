@@ -27,9 +27,9 @@
 - Use one of the various `DateTime` [constructors][constructors] to create a new `DateTime` instance.
 - You can use one of the current date time's [properties][properties] to get the current year.
 
-[parse]: https://docs.microsoft.com/en-us/dotnet/api/system.datetime.parse?view=netcore-3.1#System_DateTime_Parse_System_String_
-[operators]: https://docs.microsoft.com/en-us/dotnet/api/system.datetime?view=netcore-3.1#operators
-[properties]: https://docs.microsoft.com/en-us/dotnet/api/system.datetime?view=netcore-3.1#properties
-[to-string]: https://docs.microsoft.com/en-us/dotnet/api/system.datetime.tostring?view=netcore-3.1
+[parse]: https://learn.microsoft.com/en-us/dotnet/api/system.datetime.parse#system-datetime-parse(system-string)
+[operators]: https://learn.microsoft.com/en-us/dotnet/api/system.datetime#operators
+[properties]: https://learn.microsoft.com/en-us/dotnet/api/system.datetime#properties
+[to-string]: https://learn.microsoft.com/en-us/dotnet/api/system.datetime.tostring
 [object-placeholder]: https://fsharpforfunandprofit.com/posts/printf/#formatting-for-dummies
-[constructors]: https://docs.microsoft.com/en-us/dotnet/api/system.datetime?view=netcore-3.1#constructors
+[constructors]: https://learn.microsoft.com/en-us/dotnet/api/system.datetime#constructors
